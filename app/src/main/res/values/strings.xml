@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Fitness Tracker</string>
+    <string name="dashboard_title">Today\'s Summary</string>
+    <string name="add_activity">+ Log New Activity</string>
+    <string name="todays_log">Today\'s Activities</string>
+    <string name="delete">Delete</string>
+    <string name="weekly_progress">Weekly Progress (Last 7 Days)</string>
+</resources>
